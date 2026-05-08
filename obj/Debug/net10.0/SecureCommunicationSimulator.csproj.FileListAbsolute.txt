@@ -1,0 +1,14 @@
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\bin\Debug\net10.0\SecureCommunicationSimulator.exe
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\bin\Debug\net10.0\SecureCommunicationSimulator.deps.json
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\bin\Debug\net10.0\SecureCommunicationSimulator.runtimeconfig.json
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\bin\Debug\net10.0\SecureCommunicationSimulator.dll
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\bin\Debug\net10.0\SecureCommunicationSimulator.pdb
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\obj\Debug\net10.0\SecureCommunicationSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\obj\Debug\net10.0\SecureCommunicationSimulator.AssemblyInfoInputs.cache
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\obj\Debug\net10.0\SecureCommunicationSimulator.AssemblyInfo.cs
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\obj\Debug\net10.0\SecureCommunicationSimulator.csproj.CoreCompileInputs.cache
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\obj\Debug\net10.0\SecureCommunicationSimulator.dll
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\obj\Debug\net10.0\refint\SecureCommunicationSimulator.dll
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\obj\Debug\net10.0\SecureCommunicationSimulator.pdb
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\obj\Debug\net10.0\SecureCommunicationSimulator.genruntimeconfig.cache
+C:\Users\hurka\OneDrive\Desktop\SecureCommunicationSimulator\obj\Debug\net10.0\ref\SecureCommunicationSimulator.dll
